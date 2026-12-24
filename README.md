@@ -154,6 +154,7 @@ GitHub's limit of 6 pinned repos is far too low - these are what I consider my c
 
 [![Knowledge-Base](https://github-readme-stats-fast.vercel.app/api/pin/?username=HariSekhon&repo=Knowledge-Base&theme=ambient_gradient&description_lines_count=3)](https://github.com/HariSekhon/Knowledge-Base)
 [![Diagrams-as-Code](https://github-readme-stats-fast.vercel.app/api/pin/?username=HariSekhon&repo=Diagrams-as-Code&theme=ambient_gradient&description_lines_count=3)](https://github.com/HariSekhon/Diagrams-as-Code)
+[![AI-Configs](https://github-readme-stats-fast.vercel.app/api/pin/?username=HariSekhon&repo=AI-Configs&theme=ambient_gradient&description_lines_count=3)](https://github.com/HariSekhon/AI-Configs)
 
 <!--
 
