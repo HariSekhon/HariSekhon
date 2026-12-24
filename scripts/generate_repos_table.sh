@@ -4,7 +4,7 @@
 #  Author: Hari Sekhon
 #  Date: 2025-02-07 11:34:50 +0700 (Fri, 07 Feb 2025)
 #
-#  https///github.com/HariSekhon/HariSekhon
+#  https://github.com/HariSekhon/HariSekhon
 #
 #  License: see accompanying Hari Sekhon LICENSE file
 #
