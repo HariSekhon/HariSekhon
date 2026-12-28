@@ -37,10 +37,10 @@ Here are some ideas to get you started:
 [![GitHub Last Commit](https://img.shields.io/github/last-commit/HariSekhon/HariSekhon?logo=github)](https://github.com/HariSekhon/HariSekhon/commits/main)
 ![Page Last Updated](https://img.shields.io/github/last-commit/HariSekhon/HariSekhon?path=README.md&label=Page%20Last%20Updated&color=green)
 
-![Original Repos](https://img.shields.io/badge/Repos-39-blue?logo=github)
-![Stars](https://img.shields.io/badge/Stars-14763-blue?logo=github)
-![Forks](https://img.shields.io/badge/Forks-3749-blue?logo=github)
-![Followers](https://img.shields.io/badge/Followers-2271-blue?logo=github)
+![Original Repos](https://img.shields.io/badge/Repos-41-blue?logo=github)
+![Stars](https://img.shields.io/badge/Stars-14770-blue?logo=github)
+![Forks](https://img.shields.io/badge/Forks-3747-blue?logo=github)
+![Followers](https://img.shields.io/badge/Followers-2273-blue?logo=github)
 
 ![Total Lines](https://img.shields.io/badge/Total%20Lines-563772-blue)
 ![Total Man Years](https://img.shields.io/badge/Total%20Man%20Years-94%20years%209%20months-blue)
