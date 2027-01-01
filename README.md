@@ -89,7 +89,7 @@ Here are some ideas to get you started:
 
 20 Year IT veteran with many domain specialities. GitHub addict.
 
-💬 Ask me about: DevOps, Cloud, Data, Coding, APIs...
+💬 Ask me about: AI, DevOps, Cloud, Data, Coding, APIs...
 
 ✉️ Contact me on [LinkedIn](https://www.linkedin.com/in/HariSekhon/):
 
