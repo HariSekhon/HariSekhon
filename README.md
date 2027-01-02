@@ -85,6 +85,8 @@ Here are some ideas to get you started:
 [![Makefile](https://img.shields.io/badge/Make-6D00CC?logo=make&logoColor=white)](#devops-code)
 [![Dockerfile](https://img.shields.io/badge/Dockerfile-2496ED?logo=docker&logoColor=white)](#containerization)
 
+[![DeepWiki](https://img.shields.io/badge/DeepWiki-Documentation-0052CC?logo=googledocs&logoColor=white)](https://deepwiki.com/HariSekhon/HariSekhon)
+
 ## About Me
 
 20 Year IT veteran with many domain specialities. GitHub addict.
