@@ -1314,7 +1314,6 @@ gantt
     dateFormat  YYYY-MM-DD
     title Repositories Gantt Chart
     Configs                             :  active,  2005-10-01,  2026-12-31
-    DevOps-Bash-tools                   :  active,  2006-06-28,  2026-12-30
     Nagios-Plugins                      :  active,  2012-12-30,  2020-12-31
     lib                                 :  active,  2012-12-30,  2015-12-31
     DevOps-Perl-tools                   :  active,  2012-12-30,  2026-12-31
@@ -1325,6 +1324,7 @@ gantt
     DevOps-Python-tools                 :  active,  2015-10-27,  2026-12-31
     pylib                               :  active,  2015-10-27,  2020-12-31
     Dockerfiles                         :  active,  2016-01-17,  2022-12-31
+    DevOps-Bash-tools                   :  active,  2016-01-17,  2026-12-30
     Nagios-Plugin-Kafka                 :  active,  2016-06-07,  2017-12-31
     HAProxy-configs                     :  active,  2018-06-08,  2022-12-31
     DevOps-Golang-tools                 :  active,  2020-04-30,  2026-12-30
