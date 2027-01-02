@@ -1327,7 +1327,7 @@ gantt
     Nagios-Plugin-Kafka                 :  active,  2016-06-07,  2017-12-31
     HAProxy-configs                     :  active,  2018-06-08,  2022-12-31
     DevOps-Golang-tools                 :  active,  2020-04-30,  2026-12-30
-    Spotify-Playlists                   :  active,  2020-06-29,  2024-09-22
+    Spotify-Playlists                   :  active,  2020-06-29,  2026-12-30
     SQL-scripts                         :  active,  2020-08-05,  2026-12-30
     Kubernetes-configs                  :  active,  2020-09-16,  2026-12-30
     Templates                           :  active,  2019-11-25,  2026-12-30
