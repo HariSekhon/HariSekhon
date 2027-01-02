@@ -1585,6 +1585,9 @@ gantt
     %%Fluentd                : crit, 2018-03-31, 2026-12-30
     %%Kibana                 : crit, 2013-03-31, 2026-12-30
     SolrCloud              : done, 2013-04-01, 2024-03-01
+
+    section AI
+    AI              : active, 2023-01-01, 2026-12-30
 ```
 
 There are also Language and Tech Stack breakdowns on my GitRoll page:
