@@ -1348,6 +1348,7 @@ gantt
     Prometheus                          :  active,  2024-10-08,  2026-12-30
     Ansible                             :  active,  2024-10-08,  2026-12-30
     AI                                  :  active,  2026-12-01,  2026-12-30
+    Configs                             :  active,  2027-01-01,  2027-01-31
 ```
 
 ## Gantt Chart of my Experience
@@ -1589,7 +1590,6 @@ gantt
 
     section AI
     AI              : active, 2023-01-01, 2026-12-30
-    Configs         : active, 2027-01-01, 2027-01-31
 ```
 
 There are also Language and Tech Stack breakdowns on my GitRoll page:
